@@ -40,5 +40,9 @@ Build a machine learning-based system that predicts the resale price of a used c
 7. **Gradio	Interactive UI for model deployment**
 
 
+### run the following command to create a venv and then install libraries
 
+`python -m venv venv`\
+`pip install -r requirements.txt`
 
+might have to install `pytz` for `gradio`
